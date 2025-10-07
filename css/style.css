@@ -1,0 +1,24 @@
+body{
+    background-image: url('images/SpaceBackground.jpg');
+    cursor: none;  /* no arrow appears above the spaceship */
+}
+.spaceship{
+    width: 150px;
+    position: absolute;
+    transform: translate(-50%, -50%);  /* to make the arrow in the center of the spaceship if we wanted to show it */
+    /* transition: left 500ms, top 500ms; */
+}
+.chicken{
+    width: 90px;
+    animation: chicken-movement 1s infinite alternate;
+}
+@keyframes chicken-movement {
+    0%{
+        scale: 0.9;
+        translate: -5px;
+    }
+    100%{
+        scale: 1;
+        translate: 0px;
+    }
+}
